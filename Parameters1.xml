@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite" verbose="3">
+
+	<test name="Parameters Example 1">
+		<parameter name="uName" value="srinivas@cisolutions.com"></parameter>
+		<parameter name="pwd" value="Selenium@1"></parameter>
+		<classes>
+			<class name="testNGPrograms.Test8" />
+		</classes>
+	</test>
+</suite> 

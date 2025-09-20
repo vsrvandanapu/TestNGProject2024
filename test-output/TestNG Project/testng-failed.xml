@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [TestNG Project]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Sep Suite(failed)">
+    <classes>
+      <class name="rough.TitlesTest">
+        <methods>
+          <include name="validateTitle"/>
+        </methods>
+      </class> <!-- rough.TitlesTest -->
+      <class name="rough.DependencyTest">
+        <methods>
+          <include name="custReg"/>
+          <include name="login"/>
+        </methods>
+      </class> <!-- rough.DependencyTest -->
+    </classes>
+  </test> <!-- Sep Suite(failed) -->
+</suite> <!-- Failed suite [TestNG Project] -->

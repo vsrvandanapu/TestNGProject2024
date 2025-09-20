@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="TestNG Project">
+	<test thread-count="5" name="Sep Suite">
+		<classes>
+			<class name="rough.LoginTest" />
+			<class name="rough.TitlesTest" />
+			<class name="rough.PriorityTest" />
+			<class name="rough.DependencyTest" />
+		</classes>
+	</test> 
+</suite> 

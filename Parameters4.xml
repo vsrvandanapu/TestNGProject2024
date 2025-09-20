@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Parallel Testing" verbose="3" parallel="tests">
+
+	<test name="FF Testing">
+		<parameter name="browserName" value="ff"></parameter>
+		<classes>
+			<class name="testNGPrograms.Test11" />
+		</classes>
+	</test>
+	<test name="Chrome Testing">
+		<parameter name="browserName" value="chrome"></parameter>
+		<classes>
+			<class name="testNGPrograms.Test11" />
+		</classes>
+	</test>
+	<test name="Edge Testing">
+		<parameter name="browserName" value="edge"></parameter>
+		<classes>
+			<class name="testNGPrograms.Test11" />
+		</classes>
+	</test>
+</suite> 

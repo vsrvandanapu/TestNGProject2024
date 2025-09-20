@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Groups Demo">
+	<test thread-count="5" name="Test 1">
+		<classes>
+			<class name="rough2.LoginTest" />
+		</classes>
+	</test>
+	<test thread-count="5" name="Test 2">
+		<classes>
+			<class name="rough2.TitlesTest" />
+		</classes>
+	</test>
+	<test thread-count="5" name="Test 3">
+		<classes>
+			<class name="rough2.PriorityTest" />
+		</classes>
+	</test>
+	<test thread-count="5" name="Test 4">
+		<classes>
+			<class name="rough2.DependencyTest" />
+		</classes>
+	</test>
+</suite> 
